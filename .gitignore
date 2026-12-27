@@ -1,0 +1,11 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+src-tauri/binaries/aria2c*
+!src-tauri/binaries/README.md
+*.log
+.DS_Store
+coverage/
+playwright-report/
+test-results/
